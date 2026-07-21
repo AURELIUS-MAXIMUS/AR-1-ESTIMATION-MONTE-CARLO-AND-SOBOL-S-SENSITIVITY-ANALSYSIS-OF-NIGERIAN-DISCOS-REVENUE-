@@ -1,5 +1,0 @@
-Cluster,PP Statistic,p-value,Used Lags,Critical Value (10%),Critical Value (5%),Critical Value (2.5%),Critical Value (1%),Decision
-0,-28.459739032868754,0.0,9,0.347,0.463,0.574,0.739,Stationary
-1,-18.52333529763965,2.107398080677548e-30,9,0.347,0.463,0.574,0.739,Stationary
-2,-16.73319751723573,1.3776362997005706e-29,9,0.347,0.463,0.574,0.739,Stationary
-3,-17.01638343418916,8.518821068477137e-30,9,0.347,0.463,0.574,0.739,Stationary
