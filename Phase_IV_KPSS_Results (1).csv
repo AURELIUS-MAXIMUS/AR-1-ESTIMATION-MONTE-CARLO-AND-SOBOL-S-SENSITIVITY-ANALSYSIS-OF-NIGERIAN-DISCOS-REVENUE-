@@ -1,0 +1,5 @@
+Cluster,KPSS Statistic,p-value,Used Lags,Critical Value (10%),Critical Value (5%),Critical Value (2.5%),Critical Value (1%),Decision
+0,1.5972936048363122,0.01,6,0.347,0.463,0.574,0.739,Non-Stationary
+1,1.5787904237893124,0.01,6,0.347,0.463,0.574,0.739,Non-Stationary
+2,1.5929859620631037,0.01,6,0.347,0.463,0.574,0.739,Non-Stationary
+3,1.6091728176508227,0.01,6,0.347,0.463,0.574,0.739,Non-Stationary
